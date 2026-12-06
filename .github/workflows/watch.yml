@@ -31,7 +31,7 @@ jobs:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       TEST_PUSH: ${{ inputs.test }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       # Non-zero exit here means the push failed; state is then NOT committed,
       # so the next run reports the same change again instead of losing it.
