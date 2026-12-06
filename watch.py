@@ -29,6 +29,12 @@ TARGET_REPOS = [
     "DanShag/deVIant",            # the layer this PC runs (Pascal path)
     "caiocpl/victory-low-end",    # low-end-GPU fork, same hardware class
     "MandyFR/mandy",              # active fork
+    # Pascal launchers/forks: the only ones still live that target 8-11 GiB
+    # Pascal cards without hardware mesh shaders.
+    "Mikulovefirefly/VIctory-GTX1080Ti",  # 11 GiB Pascal fork, own launcher
+    "notsoviktoer/VIctory-GTX10-MeshEmu", # mesh-shader emulation proxy
+    "skornuta/victory-stas",              # 16/32 GiB, shader warm-up launcher
+    "shadany7824/LowVI",                  # low-end fork built on VIctory
 ]
 
 TRACKER_URL = "https://portwatch-vi.xyz/data/tracker.json"
