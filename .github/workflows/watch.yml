@@ -1,0 +1,49 @@
+name: watch
+
+# Polls a few GTA VI port repos plus the PortWatch board, and pushes one ntfy
+# notification per run when something moved. Runs entirely on GitHub runners,
+# so the PC can be off.
+
+on:
+  schedule:
+    # off the hour on purpose: top-of-hour runs are the most delayed
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      test:
+        description: 'Send a test push and exit'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      TEST_PUSH: ${{ inputs.test }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # Non-zero exit here means the push failed; state is then NOT committed,
+      # so the next run reports the same change again instead of losing it.
+      - name: poll and notify
+        run: python3 watch.py
+
+      - name: save state
+        run: |
+          if [ -f state.json ]; then git add state.json; fi
+          git diff --cached --quiet && exit 0
+          git config user.name  "deviant-watch"
+          git config user.email "deviant-watch@users.noreply.github.com"
+          git commit -m "state $(date -u +%FT%TZ)"
+          git pull --rebase --autostash -q
+          git push
