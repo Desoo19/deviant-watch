@@ -50,6 +50,14 @@ HOT_ISSUES = {
         5,   # 1070 Ti 8 GB: crashes when killing someone, 5-10 fps
         16,  # 1080 Ti 8 GB: 6-15 fps prison, 5-8 fps open world
     ],
+    # The first Pascal path from outside deVIant. 539 (GTX 1080, black world)
+    # was closed as a duplicate of 417, which now requests the compute
+    # mesh-shader fallback we need. If either is answered with code, that is
+    # the first real competitor to deVIant on this card.
+    "gamingwithhomie/larp": [
+        417,  # [Feature] compute-shader mesh fallback for no-mesh GPUs
+        539,  # GTX 1080 missing terrain, closed as dup of 417
+    ],
 }
 MAX_COMMENT_CHARS = 260
 # "+1", "bump", "me too" and thanks do not deserve a phone buzz.
@@ -105,6 +113,7 @@ def load_state():
         state = {}
     state.setdefault("boot", False)
     state.setdefault("repos", {})
+    state.setdefault("hot", {})
     state.setdefault("portwatch", None)
     state.setdefault("touched", 0)
     # early versions stored a bare SHA string per repo
@@ -267,34 +276,59 @@ def useful_comment(comment):
     return body
 
 
-def hot_comment_lines(repo, issues):
-    """Newest substantive comment on the watched Pascal issues.
+def hot_issue_replies(repo, markers, seed):
+    """Newest substantive comment on the watched Pascal issues, by number.
 
-    A reply is where an 8 GiB fix actually gets posted, and the plain issue
-    push only carries the title, so the comment text is fetched explicitly.
+    These cannot ride on the fresh-issue list any more. larp relabels
+    thousands of issues at a time, so #417 never appears in the first page
+    and a reply there would be invisible. Each watched issue is fetched
+    directly and its marker advanced only past comments we have already
+    seen, so the same reply cannot buzz twice.
     """
-    watched = HOT_ISSUES.get(repo) or []
     lines = []
-    for issue in issues:
-        if issue["number"] not in watched:
-            continue
+    for number in HOT_ISSUES.get(repo) or []:
+        key = str(number)
+        last = markers.get(key)
         try:
-            comments = github(
-                f"/repos/{repo}/issues/{issue['number']}/comments?per_page=100"
-            )
+            issue = github(f"/repos/{repo}/issues/{number}")
         except Exception as error:
-            print(f"{repo}#{issue['number']}: comments {error} — skipped")
+            print(f"{repo}#{number}: issue {error} — skipped")
             continue
-        for comment in reversed(comments):
+        path = f"/repos/{repo}/issues/{number}/comments?per_page=100"
+        if last:
+            path += f"&since={last}"
+        try:
+            comments = github(path)
+        except Exception as error:
+            print(f"{repo}#{number}: comments {error} — skipped")
+            continue
+        if not comments:
+            continue
+        stamps = [c.get("updated_at") or c.get("created_at") or "" for c in comments]
+        if last:
+            stamps.append(last)
+        markers[key] = max(stamps)
+        if seed:
+            # First look at this issue: remember where it stands, push nothing.
+            continue
+        newest = None
+        for comment in comments:
             body = useful_comment(comment)
             if not body:
                 continue
-            who = (comment.get("user") or {}).get("login") or "?"
-            when = (comment.get("created_at") or "")[:10]
-            lines.append(
-                f"  #{issue['number']} @{who} {when}: {body[:MAX_COMMENT_CHARS]}"
-            )
-            break
+            if last and (comment.get("created_at") or "") <= last:
+                continue
+            newest = (comment, body)
+        if newest is None:
+            continue
+        comment, body = newest
+        who = (comment.get("user") or {}).get("login") or "?"
+        when = (comment.get("created_at") or "")[:10]
+        title = " ".join((issue.get("title") or "").split())[:70]
+        lines.append(
+            f"  #{number} [{issue.get('state')}] {title}\n"
+            f"    @{who} {when}: {body[:MAX_COMMENT_CHARS]}"
+        )
     return lines
 
 
@@ -325,6 +359,7 @@ def main():
     state = load_state()
     boot = state["boot"]
     repo_state = json.loads(json.dumps(state.get("repos") or {}))
+    hot_markers = json.loads(json.dumps(state.get("hot") or {}))
     board_state = state.get("portwatch")
 
     sections = []
@@ -365,7 +400,14 @@ def main():
                 i for i in issues
                 if entry.get("issues_at") and i["updated_at"] > entry["issues_at"]
             ]
-            if commits or fresh_issues:
+            replies = []
+            if repo in HOT_ISSUES:
+                markers = hot_markers.setdefault(repo, {})
+                replies = hot_issue_replies(
+                    repo, markers, seed=not markers
+                )
+                n_replies += len(replies)
+            if commits or fresh_issues or replies:
                 n_commits += len(commits)
                 n_issues += len(fresh_issues)
                 # Always name the repo: an issue-only push has no commit list
@@ -375,10 +417,11 @@ def main():
                 ]
                 if fresh_issues:
                     block.append("  issues:\n" + issue_lines(fresh_issues))
-                    replies = hot_comment_lines(repo, fresh_issues)
-                    if replies:
-                        n_replies += len(replies)
-                        block.append("  replies:\n" + "\n".join(replies))
+                # Watched Pascal threads are polled by number, not through the
+                # issue list, so a reply lands even in a repo that pushes
+                # nothing else that hour (larp relabels thousands of issues).
+                if replies:
+                    block.append("  replies:\n" + "\n".join(replies))
                 sections.append("\n".join(block))
         print(f"{repo}: {len(commits)} new commit(s)")
 
@@ -424,6 +467,7 @@ def main():
         print("unavailable: " + ", ".join(dead))
 
     state["repos"] = repo_state
+    state["hot"] = hot_markers
     state["portwatch"] = board_state
     state["boot"] = True
 
