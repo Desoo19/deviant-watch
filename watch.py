@@ -19,6 +19,7 @@ not lose state.
 import datetime
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -41,6 +42,22 @@ TARGET_REPOS = [
 ]
 
 TRACKER_URL = "https://portwatch-vi.xyz/data/tracker.json"
+
+# Issues whose *comments* matter more than their title: 8 GiB Pascal reports.
+# A one-line "title changed" push is useless; the fix usually lands in a reply.
+HOT_ISSUES = {
+    "DanShag/deVIant": [
+        5,   # 1070 Ti 8 GB: crashes when killing someone, 5-10 fps
+        16,  # 1080 Ti 8 GB: 6-15 fps prison, 5-8 fps open world
+    ],
+}
+MAX_COMMENT_CHARS = 260
+# "+1", "bump", "me too" and thanks do not deserve a phone buzz.
+NOISE = re.compile(
+    r"^(\+1|bump|same( here)?|me too|following|any (update|news|progress)|up|"
+    r"works?( fine)? for me|thanks?|thx|nice|good luck)\b",
+    re.I,
+)
 
 STATE_FILE = "state.json"
 NTFY_SERVER = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
@@ -243,6 +260,44 @@ def issue_lines(issues):
     return "\n".join(lines)
 
 
+def useful_comment(comment):
+    body = " ".join((comment.get("body") or "").split())
+    if len(body) < 25 or NOISE.match(body):
+        return None
+    return body
+
+
+def hot_comment_lines(repo, issues):
+    """Newest substantive comment on the watched Pascal issues.
+
+    A reply is where an 8 GiB fix actually gets posted, and the plain issue
+    push only carries the title, so the comment text is fetched explicitly.
+    """
+    watched = HOT_ISSUES.get(repo) or []
+    lines = []
+    for issue in issues:
+        if issue["number"] not in watched:
+            continue
+        try:
+            comments = github(
+                f"/repos/{repo}/issues/{issue['number']}/comments?per_page=100"
+            )
+        except Exception as error:
+            print(f"{repo}#{issue['number']}: comments {error} — skipped")
+            continue
+        for comment in reversed(comments):
+            body = useful_comment(comment)
+            if not body:
+                continue
+            who = (comment.get("user") or {}).get("login") or "?"
+            when = (comment.get("created_at") or "")[:10]
+            lines.append(
+                f"  #{issue['number']} @{who} {when}: {body[:MAX_COMMENT_CHARS]}"
+            )
+            break
+    return lines
+
+
 # --- notify ---------------------------------------------------------------
 def notify(title, body):
     if not NTFY_TOPIC:
@@ -315,6 +370,9 @@ def main():
                 block = [commit_lines(repo, commits, missed)] if commits else []
                 if fresh_issues:
                     block.append("  issues:\n" + issue_lines(fresh_issues))
+                    replies = hot_comment_lines(repo, fresh_issues)
+                    if replies:
+                        block.append("  replies:\n" + "\n".join(replies))
                 sections.append("\n".join(block))
         print(f"{repo}: {len(commits)} new commit(s)")
 
