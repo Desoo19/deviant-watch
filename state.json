@@ -1,19 +1,27 @@
 {
  "boot": true,
+ "hot": {
+  "DanShag/deVIant": {
+   "5": "2026-12-06T23:35:50Z"
+  },
+  "gamingwithhomie/larp": {
+   "417": "2026-12-07T19:09:53Z",
+   "539": "2026-12-07T05:04:35Z"
+  }
+ },
  "portwatch": {
   "changes": [
-   "Scout spotted ge9x0/gta6-linux (possible effort, substance 45).",
    "Scout spotted Vaximous/Victory-Blueyes (possible effort, substance 53).",
    "Scout spotted mavis140/mavis-9070xt (possible effort, substance 56).",
-   "Scout spotted NotHGM/save-garage (possible effort, substance 39).",
-   "Scout spotted TanTanTanS/gta6-launcher (possible effort, substance 48).",
-   "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 56).",
+   "Scout spotted modpapi/scripthook-vi (possible effort, substance 84).",
    "Scout spotted aashiqkhan9568-ctrl/project-leonida-gta-vi-port (possible effort, substance 67).",
+   "Scout spotted mthblnnn/KovaGTA6 (possible effort, substance 75).",
+   "Scout spotted NotHGM/save-garage (possible effort, substance 39).",
+   "Scout spotted cbw2580147369-commits/victory-arc-b580 (possible effort, substance 56).",
    "Scout spotted dankxylese/LeoTux (possible effort, substance 70).",
-   "Scout spotted modpapi/scripthook-vi (possible effort, substance 82).",
-   "Scout spotted mthblnnn/KovaGTA6 (possible effort, substance 71).",
    "Scout spotted Rohitghosh14/gta6-review-sentiment (tool, substance 48).",
    "Scout spotted khangFG/victory-vega (possible effort, substance 77).",
+   "Scout spotted Lesloo/longroad (tool, substance 62).",
    "Scout spotted MiguelSilva34/fatality (possible effort, substance 73).",
    "Scout spotted TeoAra/ArcLab (possible effort, substance 72).",
    "Scout spotted ExCorvus/whibwhi-own (possible effort, substance 63).",
@@ -25,24 +33,28 @@
    "Scout spotted Kiloutre/kilo-nvidia (possible effort, substance 74).",
    "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 61).",
    "Scout spotted imyatesy-cmd/gta6-pc-tracker (possible effort, substance 36).",
+   "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 74).",
    "Scout spotted anonymousm3/HappyNvidia (possible effort, substance 43).",
-   "Scout spotted alexec0de/GTA6OptimizationPort (possible effort, substance 36).",
+   "Scout spotted alexec0de/GTA6OptimizationPort (possible effort, substance 37).",
    "Scout spotted thementorswtor/PROJECT_ALPHA (possible effort, substance 77).",
    "Scout spotted 0xjohnnydev/macbox-gdk (possible effort, substance 90).",
    "Scout spotted JaumeMarRib/foxhound-Kestrel (possible effort, substance 65).",
    "Scout spotted mehrsamhorizon/IranianLauncher (possible effort, substance 46).",
-   "Scout spotted caiocpl/victory-low-end (possible effort, substance 80).",
+   "Scout spotted caiocpl/victory-low-end (possible effort, substance 79).",
    "Scout spotted qevyx16/GTA-6-Port-Xbox-Series-S-to-PC (possible effort, substance 37).",
    "Scout spotted HXCK3D-off/xbox-gdk-android (possible effort, substance 75).",
-   "Scout spotted Dekubi/Dekubi-Ally-X (possible effort, substance 54).",
    "Scout spotted all3n1k/VIctory-RTX3090 (possible effort, substance 68).",
+   "Scout spotted Minelliam-dev/Ybox (possible effort, substance 54).",
    "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 77).",
+   "Scout spotted jowascoolngl/Scarlett_master_exe-MandyPort-PR- (possible effort, substance 72).",
+   "Scout spotted ajcorrea/Project-Radhan (possible effort, substance 80).",
+   "Scout spotted SebSilent/vilkan (possible effort, substance 83).",
    "Scout spotted Danxney/mandy-android-port (possible effort, substance 83).",
+   "Scout spotted viper-community/viper (possible effort, substance 64).",
    "Scout spotted ivnls/IntegratedArc (possible effort, substance 87).",
    "Scout spotted bibaabooo/gulfstream (possible effort, substance 70).",
-   "Scout spotted parkzinc/chemikl-project-launcher (possible effort, substance 44).",
+   "Scout spotted parkzinc/chemikl-project-launcher (possible effort, substance 42).",
    "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 85).",
-   "Scout spotted Minelliam-dev/Ybox (possible effort, substance 54).",
    "Scout spotted elaboratecl/VIctory-AMD-4K (possible effort, substance 83).",
    "Scout spotted hanpa111/leonida-meshcompute (possible effort, substance 72).",
    "Scout spotted ProjectAmbrosia/AmbrosiaVI (possible effort, substance 83).",
@@ -51,17 +63,15 @@
    "Scout spotted whyujjwal/macbox-gdk (possible effort, substance 90).",
    "Scout spotted ajufeng/mandy-copy (possible effort, substance 83).",
    "Scout spotted Utkar5hM/iron-biscuit (possible effort, substance 90).",
-   "Scout spotted ajcorrea/Project-Radhan (possible effort, substance 80).",
    "Scout spotted MacAttack1/Lockhart-Nvidia (possible effort, substance 79).",
    "Scout spotted Guizimda12/test1 (possible effort, substance 84).",
    "Scout spotted Sc4rosAlt/HalyardPublic (possible effort, substance 82).",
-   "Scout spotted viper-community/viper (possible effort, substance 64).",
-   "Scout spotted maxritter/palmera (possible effort, substance 69).",
+   "Scout spotted niansi12580/kestrel-next (possible effort, substance 90).",
+   "Scout spotted maxritter/palmera (possible effort, substance 84).",
    "Scout spotted isaac-btw/AmericasLauncher-linux (possible effort, substance 82).",
-   "Scout spotted zhu1025960209-web/kestrel-next (possible effort, substance 70).",
+   "Scout spotted VictoryX-dev/ProjectZero (possible effort, substance 90).",
    "Scout spotted blockgameentity/Bloody (possible effort, substance 83).",
    "Scout spotted Take-Tw0/T2 (possible effort, substance 48).",
-   "Scout spotted VictoryX-dev/ProjectZero (possible effort, substance 90).",
    "Scout spotted VIctory-MA-build/VIctory-MA (possible effort, substance 66).",
    "Scout spotted dhannyell/chomp (tool, substance 72).",
    "Scout spotted Tommy0412/forge9_gui (tool, substance 43).",
@@ -73,7 +83,6 @@
    "Scout spotted SentinelInteractive/SentinelVI (tool, substance 35).",
    "Scout spotted rpfexplorer/ViceViewerVI (possible effort, substance 41).",
    "Scout spotted b1tninja/gta6 (tool, substance 37).",
-   "Scout spotted lowtidev/Lowtide (possible effort, substance 56).",
    "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 65).",
    "Scout spotted gitlab.com/Ahmet-Dedeler/GTA6-Asset-Info (substance 44).",
    "Scout spotted gitlab.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering (substance 52).",
@@ -450,7 +459,7 @@
  },
  "repos": {
   "DanShag/deVIant": {
-   "issues_at": "2026-12-06T23:35:50Z",
+   "issues_at": "2026-12-07T19:52:27Z",
    "sha": "47c273711adccd59e12466500599a0b76b6729a9"
   },
   "MandyFR/mandy": {
@@ -466,8 +475,8 @@
    "sha": "6fa8ab7cc1ebc2bf19904e51bf98f4c8a7fde649"
   },
   "gamingwithhomie/larp": {
-   "issues_at": "2026-12-07T09:02:37Z",
-   "sha": "13e71fe84009bd3fe9a8832f9b9776dd4b3195c4"
+   "issues_at": "2026-12-07T20:49:37Z",
+   "sha": "1c8a70f16cb8cbb44c335c658528e73402c19bed"
   },
   "notsoviktoer/VIctory-GTX10-MeshEmu": {
    "issues_at": "2026-11-30T15:56:34Z",
