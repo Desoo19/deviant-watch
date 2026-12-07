@@ -3,6 +3,14 @@ name: watch
 # Polls a few GTA VI port repos plus the PortWatch board, and pushes one ntfy
 # notification per run when something moved. Runs entirely on GitHub runners,
 # so the PC can be off.
+#
+# 2026-12-07: 0 scheduled runs in the first 6 h of this repo's life while
+# workflow_dispatch worked every time. GitHub only registers a cron for a new
+# repo after a delay (community #203822: same symptoms, started 2 days in).
+# Editing this file re-registers the schedule, so touch the stamp line below
+# instead of waiting blind. Fallback if it stays silent: an external cron
+# pinger calling workflow_dispatch with a fine-grained PAT.
+# schedule-stamp: 2026-12-07T01:20Z
 
 on:
   schedule:

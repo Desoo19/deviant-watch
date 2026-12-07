@@ -299,15 +299,15 @@ def hot_comment_lines(repo, issues):
 
 
 # --- notify ---------------------------------------------------------------
-def notify(title, body):
+def notify(title, body, priority=3, tags=None):
     if not NTFY_TOPIC:
         raise SystemExit("NTFY_TOPIC is not set")
     payload = {
         "topic": NTFY_TOPIC,
         "title": title[:160],
         "message": body[:MAX_BODY],
-        "priority": 3,
-        "tags": ["computer"],
+        "priority": priority,
+        "tags": tags or ["computer"],
         "click": "https://portwatch-vi.xyz/",
     }
     request = urllib.request.Request(
@@ -330,6 +330,7 @@ def main():
     sections = []
     n_commits = 0
     n_issues = 0
+    n_replies = 0
     n_board = 0
     dead = []
 
@@ -367,11 +368,16 @@ def main():
             if commits or fresh_issues:
                 n_commits += len(commits)
                 n_issues += len(fresh_issues)
-                block = [commit_lines(repo, commits, missed)] if commits else []
+                # Always name the repo: an issue-only push has no commit list
+                # to carry the link, and "#5" alone is meaningless on a phone.
+                block = [commit_lines(repo, commits, missed)] if commits else [
+                    f"https://github.com/{repo}"
+                ]
                 if fresh_issues:
                     block.append("  issues:\n" + issue_lines(fresh_issues))
                     replies = hot_comment_lines(repo, fresh_issues)
                     if replies:
+                        n_replies += len(replies)
                         block.append("  replies:\n" + "\n".join(replies))
                 sections.append("\n".join(block))
         print(f"{repo}: {len(commits)} new commit(s)")
@@ -390,8 +396,24 @@ def main():
         print(f"portwatch: {error} — state kept")
 
     if sections:
-        title = f"GTA VI dev: {n_commits} commit(s), {n_board} board move(s)"
-        status = notify(title, "\n\n".join(sections))
+        # A reply on the Pascal thread is the thing the owner asked to be told
+        # about, so it goes in the title and gets high priority.
+        parts = []
+        if n_commits:
+            parts.append(f"{n_commits} commit(s)")
+        if n_issues:
+            parts.append(f"{n_issues} issue(s)")
+        if n_board:
+            parts.append(f"{n_board} board move(s)")
+        if n_replies:
+            parts.insert(0, f"Pascal reply x{n_replies}")
+        title = "GTA VI dev: " + (", ".join(parts) or "update")
+        status = notify(
+            title,
+            "\n\n".join(sections),
+            priority=4 if n_replies else 3,
+            tags=["hammer_and_wrench"] if n_replies else None,
+        )
         print(f"push sent ({status}): {title}")
     elif boot:
         print("nothing new")
