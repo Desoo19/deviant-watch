@@ -35,6 +35,9 @@ TARGET_REPOS = [
     "notsoviktoer/VIctory-GTX10-MeshEmu", # mesh-shader emulation proxy
     "skornuta/victory-stas",              # 16/32 GiB, shader warm-up launcher
     "shadany7824/LowVI",                  # low-end fork built on VIctory
+    # VIctory fork that deVIant ports optimisations from. Needs hardware mesh
+    # shaders today (issues 539/417), but ships mouse-camera and frame gen.
+    "gamingwithhomie/larp",
 ]
 
 TRACKER_URL = "https://portwatch-vi.xyz/data/tracker.json"
