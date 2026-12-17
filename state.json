@@ -11,18 +11,18 @@
  },
  "portwatch": {
   "changes": [
+   "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 48).",
    "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
    "Scout spotted viper-mods/mod-hostage-shield (possible effort, substance 41).",
    "Scout spotted viper-community/viper (possible effort, substance 72).",
    "Scout spotted LuiSxMendoza/GTA-VI-PORT-DX12 (possible effort, substance 65).",
    "Scout spotted Elgeryy1/ocaso (possible effort, substance 50).",
-   "Scout spotted WERFESR/PANDIK-WERFESR-SHADDER (possible effort, substance 84).",
+   "Scout spotted WERFESR/PANDIK-WERFESR-SHADDER (possible effort, substance 85).",
    "Scout spotted Sumo1433/SumoNoir-Achievements (tool, substance 38).",
    "Scout spotted jzvgrow-dot/Xanax (possible effort, substance 65).",
    "Scout spotted Rohitghosh14/gta6-review-sentiment (tool, substance 49).",
    "Scout spotted JonathaXzz/pinga (possible effort, substance 50).",
    "Scout spotted ImMrHak/LarpWheel (possible effort, substance 66).",
-   "Scout spotted KryVex404/XBOX-Inspector-v0.5.0 (possible effort, substance 52).",
    "Scout spotted shyncf-source/gta6-runtime-hashes (possible effort, substance 40).",
    "Scout spotted VI-MP/VI-MP (possible effort, substance 38).",
    "Scout spotted Amaterasu-leox/portfolio-gta6 (tool, substance 52).",
@@ -60,12 +60,12 @@
    "Scout spotted bibaabooo/gulfstream (possible effort, substance 68).",
    "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 83).",
    "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 75).",
-   "Scout spotted Clascheurduturfu/xodus-windows-import (possible effort, substance 54).",
    "Scout spotted spacexjr/Netherite (possible effort, substance 80).",
+   "Scout spotted Clascheurduturfu/xodus-windows-import (possible effort, substance 54).",
    "Scout spotted hiperesp/scarlett-native (possible effort, substance 66).",
    "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77).",
    "Scout spotted amr0th/ferestre (possible effort, substance 61).",
-   "Scout spotted Doll-Eye/forza-motorsport-mac (possible effort, substance 37).",
+   "Scout spotted Doll-Eye/forza-motorsport-mac (possible effort, substance 36).",
    "Scout spotted virutas7/Darper (possible effort, substance 85).",
    "Scout spotted VIctory-MA-build/VIctory-MA (possible effort, substance 62).",
    "Scout spotted dhannyell/chomp (tool, substance 72).",
@@ -720,7 +720,7 @@
   },
   "MandyFR/mandy": {
    "issues_at": "2026-12-03T05:52:04Z",
-   "sha": "652a38957af6b24829091e91250c0fd5d4b88819"
+   "sha": "58af19b22f7978ce55162a3fafa13461ca5e2de7"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
