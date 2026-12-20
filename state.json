@@ -16,17 +16,18 @@
    "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 48).",
    "Scout spotted rxrevrxrev-maker/GodAmmoVI (possible effort, substance 44).",
    "Scout spotted pitchlakestudiostt/TriniM (possible effort, substance 45).",
-   "Scout spotted JonathaXzz/pinga (possible effort, substance 39).",
+   "Scout spotted JonathaXzz/pinga (possible effort, substance 38).",
    "Scout spotted dankxylese/LeoTux (possible effort, substance 74).",
-   "Scout spotted APOTHEKKER/GrandTheftMenu (possible effort, substance 39).",
    "Scout spotted WERFESR/PANDIK-WERFESR-SHADDER (possible effort, substance 85).",
    "Scout spotted ProjectReCity/ProjectReCity (possible effort, substance 66).",
    "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39).",
    "Scout spotted VI-MP/VI-MP (possible effort, substance 38).",
+   "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 37).",
    "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 83).",
    "Scout spotted czdtech/gta6-pc-port-checksums (tool, substance 40).",
    "Scout spotted Amaterasu-leox/portfolio-gta6 (tool, substance 52).",
-   "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 61).",
+   "Scout spotted Ramoniet/flask-gta6-dealership-portal (possible effort, substance 53).",
+   "Scout spotted lukinhasnojento/gta6-port-knowledge (possible effort, substance 59).",
    "Scout spotted Caionickpi/KaynVI-Fork-GTA6 (tool, substance 41).",
    "Scout spotted fugegate/troy (possible effort, substance 68).",
    "Scout spotted caiocpl/victory-low-end (possible effort, substance 70).",
@@ -79,7 +80,6 @@
    "Scout spotted SentinelInteractive/SentinelVI (tool, substance 35).",
    "Scout spotted b1tninja/gta6 (tool, substance 37).",
    "Scout spotted Modmee/modmee-character-editor (possible effort, substance 68).",
-   "Scout spotted CheatoOfficial/pascalvodka (possible effort, substance 83).",
    "Scout spotted VGLALALA/vodka-rdna (possible effort, substance 74).",
    "Scout spotted crazyriddler/xbased (possible effort, substance 59).",
    "Scout spotted Slaktarn700/SlaktarnVI (possible effort, substance 53).",
@@ -720,7 +720,7 @@
   },
   "MandyFR/mandy": {
    "issues_at": "2026-12-03T05:52:04Z",
-   "sha": "3e41ed114f131fdf5363095754fcef8decd9d736"
+   "sha": "993af8f788918601e284e806864b00bc7399f9f8"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
