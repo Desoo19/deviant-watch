@@ -15,12 +15,12 @@
    "Scout spotted alonesch/ViceTrack (tool, substance 41).",
    "Scout spotted QuantumOfficial2025/Vice-6 (possible effort, substance 58).",
    "Scout spotted LuiSxMendoza/GTA-VI-PORT-DX12 (possible effort, substance 64).",
-   "Scout spotted Rohitghosh14/gta6-review-sentiment (tool, substance 48).",
+   "Scout spotted Rohitghosh14/gta6-review-sentiment (tool, substance 46).",
    "Scout spotted save-garage/save-garage (tool, substance 36).",
    "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39).",
+   "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 36).",
    "Scout spotted VI-MP/VI-MP (possible effort, substance 38).",
    "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 76).",
-   "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 36).",
    "Scout spotted Poosala-Raju-Charyy/Cyberleak-Port (possible effort, substance 49).",
    "Scout spotted Elgeryy1/ocaso (possible effort, substance 50).",
    "Scout spotted czdtech/gta6-pc-port-checksums (tool, substance 38).",
@@ -41,7 +41,7 @@
    "Scout spotted qevyx16/GTA-6-Port-Xbox-Series-S-to-PC (possible effort, substance 37).",
    "Scout spotted all3n1k/VIctory-RTX3090 (possible effort, substance 68).",
    "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83).",
-   "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 71).",
+   "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 69).",
    "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 64).",
    "Scout spotted Princemachiavelli/nix-vodka (possible effort, substance 49).",
    "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 62).",
@@ -71,7 +71,7 @@
    "Scout spotted SnixSlash/Angel9-Explorer (possible effort, substance 64).",
    "Scout spotted DANOdre/OmniLocalizer (possible effort, substance 41).",
    "Scout spotted rpfexplorer/ViceViewerVI (possible effort, substance 53).",
-   "Scout spotted dhannyell/chomp (tool, substance 72).",
+   "Scout spotted dhannyell/chomp (tool, substance 71).",
    "Scout spotted lhl1/gtb6-xbox-reverse-toolkit (tool, substance 42).",
    "Scout spotted Tommy0412/forge9_gui (tool, substance 39).",
    "Scout spotted cyberpulse2077/OpenSix (tool, substance 59).",
@@ -719,8 +719,8 @@
    "sha": "4d9e8553e92e4276db540ef3cdf52206dd693ccb"
   },
   "MandyFR/mandy": {
-   "issues_at": "2026-12-23T03:15:01Z",
-   "sha": "57feb298affa9d2c99859f5f97eba0f6fceb4894"
+   "issues_at": "2026-12-23T09:13:55Z",
+   "sha": "a884d37553303e4a6ae1c57cea9c59fd572c8663"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
