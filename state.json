@@ -11,9 +11,9 @@
  },
  "portwatch": {
   "changes": [
-   "Scout spotted 0x000NULL/vicehook (possible effort, substance 42).",
-   "Scout spotted aashiqkhan9568-ctrl/project-leonida-gta-vi-port (possible effort, substance 67).",
+   "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 44).",
    "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
+   "Scout spotted aashiqkhan9568-ctrl/project-leonida-gta-vi-port (possible effort, substance 67).",
    "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 73).",
    "Scout spotted viper-community/viper (possible effort, substance 57).",
    "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
@@ -21,7 +21,7 @@
    "Scout spotted dankxylese/LeoTux (possible effort, substance 74).",
    "Scout spotted PengVIn-pc-build/PengVIn (possible effort, substance 73).",
    "Scout spotted vankata7pisaka/upgrade-gta-launcher (possible effort, substance 46).",
-   "Scout spotted JonathaXzz/zvkvi (possible effort, substance 50).",
+   "Scout spotted JonathaXzz/zvkvi (possible effort, substance 49).",
    "Scout spotted s4mmydev/the-black-chicken (possible effort, substance 59).",
    "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39).",
    "Scout spotted Feng-hua-A/VISF-VISE-Port-ZH-CN (possible effort, substance 36).",
@@ -52,7 +52,7 @@
    "Scout spotted LuiSxMendoza/GTA-VI-PORT-DX12 (possible effort, substance 63).",
    "Scout spotted Vihaan2012-cmyk/Larp-Engine (possible effort, substance 57).",
    "Scout spotted Princemachiavelli/nix-vodka (possible effort, substance 49).",
-   "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 60).",
+   "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 59).",
    "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 83).",
    "Scout spotted Aditay7/xbox-metal-layer (possible effort, substance 55).",
    "Scout spotted hexcess/hexcess (possible effort, substance 38).",
@@ -69,7 +69,7 @@
    "Scout spotted hiperesp/scarlett-native (possible effort, substance 64).",
    "Scout spotted virutas7/Darper (possible effort, substance 75).",
    "Scout spotted VIctory-MA-build/VIctory-MA (possible effort, substance 62).",
-   "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 59).",
+   "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 62).",
    "Scout spotted b1tninja/gta6 (tool, substance 37).",
    "Scout spotted SnixSlash/Angel9-Explorer (possible effort, substance 64).",
    "Scout spotted DANOdre/OmniLocalizer (possible effort, substance 41).",
@@ -720,7 +720,7 @@
   },
   "MandyFR/mandy": {
    "issues_at": "2026-12-26T03:12:32Z",
-   "sha": "c24fe849c8e8d8499b8e33776a983c66ab320b23"
+   "sha": "61ce281481e69816b11c343ec599bfdc7e50886c"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
