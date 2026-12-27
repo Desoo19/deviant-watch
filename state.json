@@ -12,11 +12,10 @@
  "portwatch": {
   "changes": [
    "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 50).",
-   "Scout spotted 0x000NULL/vicehook (possible effort, substance 42).",
    "Scout spotted aashiqkhan9568-ctrl/project-leonida-gta-vi-port (possible effort, substance 67).",
    "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 53).",
-   "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
    "Scout spotted dankxylese/LeoTux (possible effort, substance 74).",
+   "Scout spotted KryVex404/XBOX-Inspector-v0.5.0 (possible effort, substance 52).",
    "Scout spotted viper-community/viper (possible effort, substance 57).",
    "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
    "Scout spotted anachronic-build/anachronic (possible effort, substance 51).",
@@ -42,10 +41,10 @@
    "Scout spotted JaumeMarRib/foxhound-Kestrel (possible effort, substance 50).",
    "Scout spotted mehrsamhorizon/IranianLauncher (possible effort, substance 37).",
    "Scout spotted all3n1k/VIctory-RTX3090 (possible effort, substance 68).",
+   "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83).",
    "Scout spotted exefer/vodka-runner (possible effort, substance 69).",
    "Scout spotted Vorlain/XboxRecomp-AutoToolkits (possible effort, substance 49).",
    "Scout spotted jowascoolngl/Scarlett_master_exe-MandyPort-PR- (possible effort, substance 69).",
-   "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 75).",
    "Scout spotted iaguu/leonida-linux (possible effort, substance 82).",
    "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 62).",
    "Scout spotted LuiSxMendoza/GTA-VI-PORT-DX12 (possible effort, substance 62).",
@@ -68,11 +67,12 @@
    "Scout spotted hiperesp/scarlett-native (possible effort, substance 64).",
    "Scout spotted virutas7/Darper (possible effort, substance 75).",
    "Scout spotted VIctory-MA-build/VIctory-MA (possible effort, substance 62).",
-   "Scout spotted baragouinneur/ViceVI (possible effort, substance 51).",
+   "Scout spotted baragouinneur/ViceVI (possible effort, substance 78).",
+   "Scout spotted sir-lord-pizza/Rpf9-Browser (tool, substance 47).",
    "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 68).",
    "Scout spotted b1tninja/gta6 (tool, substance 37).",
    "Scout spotted SnixSlash/Angel9-Explorer (possible effort, substance 64).",
-   "Scout spotted DANOdre/OmniLocalizer (possible effort, substance 39).",
+   "Scout spotted DANOdre/OmniLocalizer (possible effort, substance 38).",
    "Scout spotted rpfexplorer/ViceViewerVI (possible effort, substance 50).",
    "Scout spotted dhannyell/chomp (tool, substance 57).",
    "Scout spotted lhl1/gtb6-xbox-reverse-toolkit (tool, substance 41).",
@@ -720,7 +720,7 @@
   },
   "MandyFR/mandy": {
    "issues_at": "2026-12-26T03:12:32Z",
-   "sha": "1ea4e1b03fb3f8013ec05b39d8240fbccfb4b2df"
+   "sha": "2beab18e80b40a86edcc48fe10a38071e6e9036c"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
