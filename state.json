@@ -11,24 +11,24 @@
  },
  "portwatch": {
   "changes": [
+   "Scout spotted Bebrik229/VIctory-NVIDIA-Hybrid (possible effort, substance 68).",
+   "Scout spotted IvyNotFound/FloridaNeXT (possible effort, substance 56).",
+   "Scout spotted Pawnik/XSE (possible effort, substance 71).",
+   "Scout spotted adamirshad/sable (possible effort, substance 46).",
    "Scout spotted ge9x0/gta6-linux (possible effort, substance 45).",
-   "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 53).",
-   "Scout spotted aashiqkhan9568-ctrl/project-leonida-gta-vi-port (possible effort, substance 67).",
+   "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
    "Scout spotted 0x000NULL/vicehook (possible effort, substance 42).",
-   "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 50).",
+   "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 56).",
+   "Scout spotted aashiqkhan9568-ctrl/project-leonida-gta-vi-port (possible effort, substance 67).",
    "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
+   "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 53).",
    "Scout spotted dankxylese/LeoTux (possible effort, substance 74).",
    "Scout spotted KryVex404/XBOX-Inspector-v0.5.0 (possible effort, substance 52).",
    "Scout spotted viper-community/viper (possible effort, substance 57).",
-   "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
-   "Scout spotted PengVIn-pc-build/PengVIn (possible effort, substance 73).",
-   "Scout spotted vankata7pisaka/upgrade-gta-launcher (possible effort, substance 46).",
-   "Scout spotted fixafail/portwatch-public (possible effort, substance 42).",
    "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39).",
    "Scout spotted VI-MP/VI-MP (possible effort, substance 38).",
-   "Scout spotted Feng-hua-A/VISF-VISE-Port-ZH-CN (possible effort, substance 36).",
    "Scout spotted Amaterasu-leox/portfolio-gta6 (tool, substance 45).",
-   "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 78).",
+   "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 77).",
    "Scout spotted s4mmydev/the-black-chicken (possible effort, substance 59).",
    "Scout spotted Poosala-Raju-Charyy/Cyberleak-Port (possible effort, substance 49).",
    "Scout spotted fugegate/troy (possible effort, substance 66).",
@@ -710,8 +710,8 @@
     "tier": "tracked"
    }
   },
-  "news_id": "2026-12-11-take-two-takes-its-gta-vi-port-crackdown",
-  "news_title": "Take-Two takes its GTA VI port crackdown beyond GitHub with a Cloudflare notice"
+  "news_id": "2026-12-28-multiplayer-server-browser",
+  "news_title": "New on PortWatch: every GTA VI multiplayer server in one live list"
  },
  "repos": {
   "DanShag/deVIant": {
@@ -720,7 +720,7 @@
   },
   "MandyFR/mandy": {
    "issues_at": "2026-12-28T14:24:00Z",
-   "sha": "138bd8cfa43dc5db642c91ad11992466850b3a32"
+   "sha": "ab1e1af02b61fb5e63527d209d5f01b8cb015abd"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
