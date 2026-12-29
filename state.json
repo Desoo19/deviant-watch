@@ -11,26 +11,25 @@
  },
  "portwatch": {
   "changes": [
-   "Scout spotted Bebrik229/VIctory-NVIDIA-Hybrid (possible effort, substance 68).",
-   "Scout spotted IvyNotFound/FloridaNeXT (possible effort, substance 56).",
    "Scout spotted Pawnik/XSE (possible effort, substance 71).",
    "Scout spotted adamirshad/sable (possible effort, substance 46).",
    "Scout spotted ge9x0/gta6-linux (possible effort, substance 45).",
+   "Scout spotted aashiqkhan9568-ctrl/project-leonida-gta-vi-port (possible effort, substance 67).",
    "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
    "Scout spotted 0x000NULL/vicehook (possible effort, substance 42).",
    "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 56).",
-   "Scout spotted aashiqkhan9568-ctrl/project-leonida-gta-vi-port (possible effort, substance 67).",
    "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
    "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 53).",
    "Scout spotted dankxylese/LeoTux (possible effort, substance 74).",
    "Scout spotted KryVex404/XBOX-Inspector-v0.5.0 (possible effort, substance 52).",
-   "Scout spotted viper-community/viper (possible effort, substance 57).",
+   "Scout spotted FijshH/Veyra-macOS (tool, substance 56).",
    "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39).",
    "Scout spotted VI-MP/VI-MP (possible effort, substance 38).",
    "Scout spotted Amaterasu-leox/portfolio-gta6 (tool, substance 45).",
    "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 77).",
    "Scout spotted s4mmydev/the-black-chicken (possible effort, substance 59).",
-   "Scout spotted Poosala-Raju-Charyy/Cyberleak-Port (possible effort, substance 49).",
+   "Scout spotted Poosala-Raju-Charyy/Cyberleak-Port (possible effort, substance 48).",
+   "Scout spotted Ethan-Haque/gta6-manual-transmission (tool, substance 38).",
    "Scout spotted fugegate/troy (possible effort, substance 66).",
    "Scout spotted caiocpl/victory-low-end (possible effort, substance 68).",
    "Scout spotted Americas-Launcher-desktop/AmericasLauncher (possible effort, substance 64).",
@@ -53,6 +52,7 @@
    "Scout spotted Princemachiavelli/nix-vodka (possible effort, substance 48).",
    "Scout spotted oliedevofc/WelcomeToVice (possible effort, substance 59).",
    "Scout spotted MRSEEO/VIctory-Intel-Arc (possible effort, substance 83).",
+   "Scout spotted ivnls/IntegratedArc (possible effort, substance 83).",
    "Scout spotted Aditay7/xbox-metal-layer (possible effort, substance 55).",
    "Scout spotted hexcess/hexcess (possible effort, substance 38).",
    "Scout spotted hexcess/hexcess.github.io (possible effort, substance 48).",
@@ -719,8 +719,8 @@
    "sha": "0f6a2ec273ebc256c0f1569f4c0172ffe743fdc3"
   },
   "MandyFR/mandy": {
-   "issues_at": "2026-12-28T14:24:00Z",
-   "sha": "ab1e1af02b61fb5e63527d209d5f01b8cb015abd"
+   "issues_at": "2026-12-29T02:52:49Z",
+   "sha": "89e3b70a384b987213374a504bd63934892f3eb1"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
