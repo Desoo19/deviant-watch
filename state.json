@@ -11,7 +11,6 @@
  },
  "portwatch": {
   "changes": [
-   "Scout spotted Metroz-sudo/metroz (possible effort, substance 48).",
    "Scout spotted sebiman1234-bot/SebastianVI (possible effort, substance 50).",
    "Scout spotted ball-droid/xbox6pc (possible effort, substance 48).",
    "Scout spotted Lkxex/LucVIa (possible effort, substance 64).",
@@ -27,10 +26,11 @@
    "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
    "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
    "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 56).",
+   "Scout spotted Pooldead666/Eloise-ancien (possible effort, substance 68).",
+   "Scout spotted vankata7pisaka/upgrade-gta-launcher (possible effort, substance 43).",
    "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 52).",
    "Scout spotted Marlon2D/Executavel-gta-6-Brasil-Play-v1.0.0 (possible effort, substance 62).",
    "Scout spotted dankxylese/LeoTux (possible effort, substance 74).",
-   "Scout spotted KryVex404/XBOX-Inspector-v0.5.0 (possible effort, substance 52).",
    "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39).",
    "Scout spotted Ethan-Haque/gta6-manual-transmission (tool, substance 38).",
    "Scout spotted fugegate/troy (possible effort, substance 66).",
@@ -45,7 +45,7 @@
    "Scout spotted mehrsamhorizon/IranianLauncher (possible effort, substance 37).",
    "Scout spotted all3n1k/VIctory-RTX3090 (possible effort, substance 68).",
    "Scout spotted lowpowermode03-dev/Leonida-Project (possible effort, substance 89).",
-   "Scout spotted exefer/vodka-runner (possible effort, substance 63).",
+   "Scout spotted exefer/vodka-runner (possible effort, substance 60).",
    "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83).",
    "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 62).",
    "Scout spotted Vorlain/XboxRecomp-AutoToolkits (possible effort, substance 49).",
@@ -60,16 +60,16 @@
    "Scout spotted Aditay7/xbox-metal-layer (possible effort, substance 55).",
    "Scout spotted hexcess/hexcess (possible effort, substance 38).",
    "Scout spotted hexcess/hexcess.github.io (possible effort, substance 48).",
-   "Scout spotted spacexjr/Netherite (possible effort, substance 83).",
    "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77).",
+   "Scout spotted spacexjr/Netherite (possible effort, substance 83).",
    "Scout spotted Rnbonnie/UPP (possible effort, substance 59).",
    "Scout spotted cat-project-hat/wave64 (possible effort, substance 73).",
    "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 60).",
    "Scout spotted virutas7/Darper (possible effort, substance 75).",
    "Scout spotted VIctory-MA-build/VIctory-MA (possible effort, substance 62).",
+   "Scout spotted sir-lord-pizza/Rpf9-Browser (tool, substance 72).",
    "Scout spotted letilav0/VISE-Studio (tool, substance 60).",
    "Scout spotted baragouinneur/ViceVI (possible effort, substance 84).",
-   "Scout spotted sir-lord-pizza/Rpf9-Browser (tool, substance 72).",
    "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 62).",
    "Scout spotted b1tninja/gta6 (tool, substance 37).",
    "Scout spotted SnixSlash/Angel9-Explorer (possible effort, substance 63).",
@@ -720,7 +720,7 @@
   },
   "MandyFR/mandy": {
    "issues_at": "2026-12-30T07:22:24Z",
-   "sha": "e27292ac6a60854395a09878428a2cdda8e9e0cc"
+   "sha": "7982561620cd789b723cbe823a265adba8fd48fb"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
