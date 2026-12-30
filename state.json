@@ -11,6 +11,7 @@
  },
  "portwatch": {
   "changes": [
+   "Scout spotted Metroz-sudo/metroz (possible effort, substance 48).",
    "Scout spotted sebiman1234-bot/SebastianVI (possible effort, substance 50).",
    "Scout spotted ball-droid/xbox6pc (possible effort, substance 48).",
    "Scout spotted Lkxex/LucVIa (possible effort, substance 64).",
@@ -22,8 +23,8 @@
    "Scout spotted IvyNotFound/FloridaNeXT (possible effort, substance 56).",
    "Scout spotted Pawnik/XSE (possible effort, substance 71).",
    "Scout spotted adamirshad/sable (possible effort, substance 46).",
-   "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
    "Scout spotted 0x000NULL/vicehook (possible effort, substance 42).",
+   "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
    "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
    "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 56).",
    "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 52).",
@@ -44,7 +45,6 @@
    "Scout spotted mehrsamhorizon/IranianLauncher (possible effort, substance 37).",
    "Scout spotted all3n1k/VIctory-RTX3090 (possible effort, substance 68).",
    "Scout spotted lowpowermode03-dev/Leonida-Project (possible effort, substance 89).",
-   "Scout spotted CaullenOmdahl/axion-fluxer-bot (possible effort, substance 92).",
    "Scout spotted exefer/vodka-runner (possible effort, substance 63).",
    "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83).",
    "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 62).",
@@ -67,7 +67,7 @@
    "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 60).",
    "Scout spotted virutas7/Darper (possible effort, substance 75).",
    "Scout spotted VIctory-MA-build/VIctory-MA (possible effort, substance 62).",
-   "Scout spotted letilav0/VISE-Studio (tool, substance 46).",
+   "Scout spotted letilav0/VISE-Studio (tool, substance 60).",
    "Scout spotted baragouinneur/ViceVI (possible effort, substance 84).",
    "Scout spotted sir-lord-pizza/Rpf9-Browser (tool, substance 72).",
    "Scout spotted Nazzgy/Blender-Tools-VI (possible effort, substance 62).",
@@ -719,8 +719,8 @@
    "sha": "0f6a2ec273ebc256c0f1569f4c0172ffe743fdc3"
   },
   "MandyFR/mandy": {
-   "issues_at": "2026-12-30T01:19:48Z",
-   "sha": "24960c01012159e6ee9244e559afc89dbad79ba5"
+   "issues_at": "2026-12-30T07:22:24Z",
+   "sha": "e27292ac6a60854395a09878428a2cdda8e9e0cc"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
