@@ -21,6 +21,7 @@
    "Scout spotted IvyNotFound/FloridaNeXT (possible effort, substance 56).",
    "Scout spotted Pawnik/XSE (possible effort, substance 71).",
    "Scout spotted adamirshad/sable (possible effort, substance 46).",
+   "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 46).",
    "Scout spotted 0x000NULL/vicehook (possible effort, substance 42).",
    "Scout spotted bymsec/gold-wolf (possible effort, substance 62).",
    "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
@@ -29,9 +30,9 @@
    "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 56).",
    "Scout spotted Pooldead666/Eloise-ancien (possible effort, substance 68).",
    "Scout spotted vankata7pisaka/upgrade-gta-launcher (possible effort, substance 43).",
-   "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 50).",
    "Scout spotted Marlon2D/Executavel-gta-6-Brasil-Play-v1.0.0 (possible effort, substance 62).",
    "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39).",
+   "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35).",
    "Scout spotted Ethan-Haque/gta6-manual-transmission (tool, substance 38).",
    "Scout spotted fugegate/troy (possible effort, substance 66).",
    "Scout spotted caiocpl/victory-low-end (possible effort, substance 68).",
@@ -59,10 +60,9 @@
    "Scout spotted Aditay7/xbox-metal-layer (possible effort, substance 55).",
    "Scout spotted hexcess/hexcess (possible effort, substance 38).",
    "Scout spotted hexcess/hexcess.github.io (possible effort, substance 48).",
-   "Scout spotted LuiSxMendoza/GTA-VI-PORT-VULKAN (possible effort, substance 62).",
    "Scout spotted spacexjr/Netherite (possible effort, substance 83).",
    "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77).",
-   "Scout spotted Rnbonnie/UPP (possible effort, substance 59).",
+   "Scout spotted Rnbonnie/UPP (possible effort, substance 51).",
    "Scout spotted cat-project-hat/wave64 (possible effort, substance 62).",
    "Scout spotted x6j1ZiqfbxA3u12HVk/Project-Americas (possible effort, substance 60).",
    "Scout spotted virutas7/Darper (possible effort, substance 75).",
@@ -719,8 +719,8 @@
    "sha": "0f6a2ec273ebc256c0f1569f4c0172ffe743fdc3"
   },
   "MandyFR/mandy": {
-   "issues_at": "2026-12-30T20:11:01Z",
-   "sha": "10ffd9a09a03d364a03367d6d0a4b93206ce3874"
+   "issues_at": "2026-12-31T05:09:01Z",
+   "sha": "01b160811b92807fb4775e7ea8c4de1ab61fcacc"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
