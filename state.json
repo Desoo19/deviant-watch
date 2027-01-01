@@ -11,24 +11,24 @@
  },
  "portwatch": {
   "changes": [
-   "Scout spotted IvyNotFound/FloridaNeXT (possible effort, substance 56).",
-   "Scout spotted Pawnik/XSE (possible effort, substance 71).",
    "Scout spotted adamirshad/sable (possible effort, substance 46).",
+   "Scout spotted okone1995/ImpulseTriggersVI (possible effort, substance 37).",
+   "Scout spotted 0x000NULL/vicehook (possible effort, substance 42).",
+   "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 48).",
+   "Scout spotted hech765/GTA6-Mod-Menu (possible effort, substance 46).",
    "Scout spotted SobusaDriver/gta-vi-steamos (possible effort, substance 52).",
    "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
-   "Scout spotted 0x000NULL/vicehook (possible effort, substance 42).",
-   "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 47).",
    "Scout spotted bymsec/gold-wolf (possible effort, substance 63).",
-   "Scout spotted Kertadz/Impulse-VI (possible effort, substance 44).",
+   "Scout spotted Kertadz/Impulse-VI (possible effort, substance 43).",
    "Scout spotted LuiSxMendoza/GTA-VI-PORT-DX12 (possible effort, substance 72).",
+   "Scout spotted Pooldead666/Eloise (possible effort, substance 68).",
    "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
    "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 56).",
    "Scout spotted Pooldead666/Eloise-ancien (possible effort, substance 68).",
-   "Scout spotted vankata7pisaka/upgrade-gta-launcher (possible effort, substance 42).",
    "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39).",
-   "Scout spotted ggplaylab/gta6-pc-port-tracker (possible effort, substance 44).",
-   "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35).",
    "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 75).",
+   "Scout spotted ggplaylab/gta6-pc-port-tracker (possible effort, substance 42).",
+   "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35).",
    "Scout spotted cheese123113/gta6-replay-mod (possible effort, substance 37).",
    "Scout spotted TechnoAfandi/Port-Cleaner (possible effort, substance 44).",
    "Scout spotted FijshH/Veyra-macOS (tool, substance 56).",
@@ -59,7 +59,7 @@
    "Scout spotted Aditay7/xbox-metal-layer (possible effort, substance 55).",
    "Scout spotted hexcess/hexcess (possible effort, substance 38).",
    "Scout spotted hexcess/hexcess.github.io (possible effort, substance 48).",
-   "Scout spotted LuiSxMendoza/GTA-VI-PORT-VULKAN (possible effort, substance 62).",
+   "Scout spotted LinkLinLink/cnf-owned-addon (possible effort, substance 40).",
    "Scout spotted spacexjr/Netherite (possible effort, substance 83).",
    "Scout spotted geoffwoollams/wine-pogue (possible effort, substance 77).",
    "Scout spotted Rnbonnie/UPP (possible effort, substance 45).",
@@ -719,8 +719,8 @@
    "sha": "0f6a2ec273ebc256c0f1569f4c0172ffe743fdc3"
   },
   "MandyFR/mandy": {
-   "issues_at": "2027-01-01T04:33:54Z",
-   "sha": "2ef4d1802c0dadcb73cdf3410bc6f67a1842255e"
+   "issues_at": "2027-01-01T15:49:57Z",
+   "sha": "af1781a8aea985ecd6898884a843f1034b02c60e"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
