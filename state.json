@@ -15,10 +15,10 @@
    "Scout spotted Pawnik/XSE (possible effort, substance 71).",
    "Scout spotted adamirshad/sable (possible effort, substance 46).",
    "Scout spotted 0x000NULL/vicehook (possible effort, substance 42).",
+   "Scout spotted bymsec/gold-wolf (possible effort, substance 63).",
    "Scout spotted 0x000NULL/vicerpf-modloader (possible effort, substance 36).",
    "Scout spotted SobusaDriver/gta-vi-steamos (possible effort, substance 50).",
    "Scout spotted Noamb15/gta6-save-to-anything (possible effort, substance 46).",
-   "Scout spotted bymsec/gold-wolf (possible effort, substance 62).",
    "Scout spotted LuiSxMendoza/GTA-VI-PORT-DX12 (possible effort, substance 73).",
    "Scout spotted NotHGM/save-garage (possible effort, substance 42).",
    "Scout spotted xXxStronicxXx/gta6-companion (possible effort, substance 56).",
@@ -26,9 +26,9 @@
    "Scout spotted vankata7pisaka/upgrade-gta-launcher (possible effort, substance 42).",
    "Scout spotted Marlon2D/Executavel-gta-6-Brasil-Play-v1.0.0 (possible effort, substance 62).",
    "Scout spotted gu1921859237-commits/gta6-port-cn (possible effort, substance 39).",
+   "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35).",
    "Scout spotted AntiDajjal/m0-mod-menu (possible effort, substance 76).",
    "Scout spotted cheese123113/gta6-replay-mod (possible effort, substance 37).",
-   "Scout spotted aimuka/gta6-pc-port-tracker (possible effort, substance 35).",
    "Scout spotted TechnoAfandi/Port-Cleaner (possible effort, substance 44).",
    "Scout spotted FijshH/Veyra-macOS (tool, substance 56).",
    "Scout spotted Ethan-Haque/gta6-manual-transmission (tool, substance 38).",
@@ -43,7 +43,7 @@
    "Scout spotted JaumeMarRib/foxhound-Kestrel (possible effort, substance 50).",
    "Scout spotted mehrsamhorizon/IranianLauncher (possible effort, substance 37).",
    "Scout spotted all3n1k/VIctory-RTX3090 (possible effort, substance 68).",
-   "Scout spotted exefer/tequila-runner (possible effort, substance 60).",
+   "Scout spotted exefer/tequila-runner (possible effort, substance 61).",
    "Scout spotted NotADonkey44/NightDrive-Reloaded (possible effort, substance 83).",
    "Scout spotted m4stanuj/M4ST-XBridge (possible effort, substance 49).",
    "Scout spotted PlayGreg6Web/playGreg6web (possible effort, substance 62).",
@@ -720,7 +720,7 @@
   },
   "MandyFR/mandy": {
    "issues_at": "2026-12-31T15:45:55Z",
-   "sha": "b6de203dc58fdf735643b9855d4949c9b8d89399"
+   "sha": "f11952b220c2b5a03372bee513bd8f4bd493a69c"
   },
   "Mikulovefirefly/VIctory-GTX1080Ti": {
    "issues_at": "2026-12-04T16:45:17Z",
